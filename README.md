@@ -16,7 +16,7 @@
   <a href="https://github.com/NibrasAz7/comfio/actions/workflows/test.yml"><img src="https://github.com/NibrasAz7/comfio/actions/workflows/test.yml/badge.svg?branch=main" alt="Tests" /></a><br/>
   <a href="https://comfio.readthedocs.io/"><img src="https://readthedocs.org/projects/comfio/badge/?version=stable" alt="Docs" /></a>
   <a href="https://github.com/NibrasAz7/comfio/blob/main/LICENSE"><img src="https://img.shields.io/pypi/l/comfio?color=blue" alt="MIT" /></a>
-  <a href="https://pepy.tech/project/comfio"><img src="https://static.pepy.tech/badge/comfio/months/py3?color=blue" alt="Downloads" /></a>
+  <a href="https://pepy.tech/project/comfio"><img src="https://static.pepy.tech/badge/comfio/month?color=blue" alt="Downloads" /></a>
   <a href="https://doi.org/10.5281/zenodo.24716658"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24716658.svg" alt="DOI" /></a>
   <img src="https://img.shields.io/badge/status-beta-orange" alt="Beta" />
 </p>
