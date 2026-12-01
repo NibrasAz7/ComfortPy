@@ -114,7 +114,8 @@ dev = [
 
 [project.urls]
 Homepage = "https://github.com/NibrasAz7/comfio"
-Documentation = "https://github.com/NibrasAz7/comfio#readme"
+Documentation = "https://comfio.readthedocs.io/"
+"Source Code" = "https://github.com/NibrasAz7/comfio"
 Repository = "https://github.com/NibrasAz7/comfio.git"
 Issues = "https://github.com/NibrasAz7/comfio/issues"
 

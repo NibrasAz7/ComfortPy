@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Documentation
+    url: https://comfio.readthedocs.io/
+    about: API reference, theory pages, and how-to guides
+  - name: Examples & tutorials
+    url: https://github.com/NibrasAz7/comfio/tree/main/examples
+    about: Colab notebooks and runnable examples
