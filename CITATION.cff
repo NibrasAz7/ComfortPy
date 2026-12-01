@@ -9,6 +9,11 @@ repository-code: "https://github.com/NibrasAz7/comfio"
 url: "https://github.com/NibrasAz7/comfio"
 version: "0.1.9.4"
 date-released: "2026-12-01"
+doi: 10.5281/zenodo.24716658
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24716658
+    description: "Concept DOI — resolves to the latest archived release"
 license: MIT
 keywords:
   - thermal comfort

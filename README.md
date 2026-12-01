@@ -17,8 +17,8 @@
   <a href="https://comfio.readthedocs.io/"><img src="https://readthedocs.org/projects/comfio/badge/?version=stable" alt="Docs" /></a>
   <a href="https://github.com/NibrasAz7/comfio/blob/main/LICENSE"><img src="https://img.shields.io/pypi/l/comfio?color=blue" alt="MIT" /></a>
   <a href="https://pepy.tech/project/comfio"><img src="https://static.pepy.tech/badge/comfio/months/py3?color=blue" alt="Downloads" /></a>
+  <a href="https://doi.org/10.5281/zenodo.24716658"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24716658.svg" alt="DOI" /></a>
   <img src="https://img.shields.io/badge/status-beta-orange" alt="Beta" />
-  <!-- [TODO: Zenodo DOI badge] -->
 </p>
 
 Building IEQ data lives in silos — PMV spreadsheets here, CO₂ logs there,
@@ -221,10 +221,15 @@ w = preset_weights("office")            # or custom_weights(...)
   title   = {comfio: A Multi-Domain IEQ \& Performance Contract
              Framework for Smart Buildings},
   year    = {2026},
+  doi     = {10.5281/zenodo.24716658},
   url     = {https://github.com/NibrasAz7/comfio},
-  version = {0.1.9.3},
+  version = {0.1.9.4},
 }
 ```
+
+Archived releases are DOI-minted on
+[Zenodo](https://doi.org/10.5281/zenodo.24716658) (concept DOI — always
+resolves to the latest version).
 
 comfio wraps peer-reviewed methods — cite the underlying work too:
 pythermalcomfort (Tartarini & Schiavon 2020), Fanger (1970),
