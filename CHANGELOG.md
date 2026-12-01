@@ -7,6 +7,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.9.4] - 2026-12-01
+
+### Added
+
+- CONTRIBUTING.md, CODE_OF_CONDUCT.md (Contributor Covenant 2.1), SECURITY.md with private vulnerability reporting
+- GitHub issue templates (bug, feature) + pull-request template
+- `examples/generate_sample_data.py` + `sample_sensor_data.csv` — demo sensor dataset generator
+- Repository topics for discoverability (ieq, thermal-comfort, pmv, indoor-air-quality, …)
+
+### Changed
+
+- New brand icon — white gauge ring + red pendulum needle + pill ticks on #666dea tile (README, docs, GUI, site)
+- README: pain-first opening, expected-output comments, Mermaid architecture diagram, collapsible citation block
+- PyPI `Documentation` URL now points to comfio.readthedocs.io
+
 ## [0.1.9.3] - 2026-11-24
 
 ### Fixed

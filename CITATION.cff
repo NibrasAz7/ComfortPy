@@ -7,8 +7,8 @@ authors:
     family-names: "ABO ALZAHAB"
 repository-code: "https://github.com/NibrasAz7/comfio"
 url: "https://github.com/NibrasAz7/comfio"
-version: "0.1.9.3"
-date-released: "2026-11-24"
+version: "0.1.9.4"
+date-released: "2026-12-01"
 license: MIT
 keywords:
   - thermal comfort
